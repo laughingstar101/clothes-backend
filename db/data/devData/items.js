@@ -1,7 +1,7 @@
 module.exports = [
   {
     title: "Test Shirt",
-    price: "RM10.00",
+    price: "10.00",
     color: "Pink",
     category: "Shirt",
     brand: "Unbranded",
@@ -14,7 +14,7 @@ module.exports = [
   },
   {
     title: "Test Skirt",
-    price: "RM25.50",
+    price: "25.50",
     color: "Periwinkle",
     category: "Skirt",
     brand: "Elle",
